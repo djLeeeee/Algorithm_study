@@ -12,11 +12,3 @@
 | [Bronze](./bronze.md) | 3 |
 | [Unrated](./unrated.md) | 1 |
 | **합계** | **373** |
-
-## 바로가기
-
-- [Platinum](./platinum.md)
-- [Gold](./gold.md)
-- [Silver](./silver.md)
-- [Bronze](./bronze.md)
-- [Unrated](./unrated.md)

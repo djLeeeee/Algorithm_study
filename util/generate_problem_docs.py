@@ -195,12 +195,6 @@ def generate_index_markdown(all_problems: dict[str, list[Problem]]) -> str:
             lines.append(f"| [{tier_display[tier]}](./{tier}.md) | {count} |")
 
     lines.append(f"| **합계** | **{total}** |")
-
-    lines.append("\n## 바로가기\n")
-    for tier in tier_order:
-        if tier in all_problems:
-            lines.append(f"- [{tier_display[tier]}](./{tier}.md)")
-
     return "\n".join(lines) + "\n"
 
 
