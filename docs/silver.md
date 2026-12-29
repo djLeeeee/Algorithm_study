@@ -1,6 +1,6 @@
 # Silver 문제 목록
 
-총 59문제
+총 60문제
 
 
 ## Silver I
@@ -16,6 +16,7 @@
 | [1713](https://www.acmicpc.net/problem/1713) | 후보 추천하기 | 2023.08.09 |
 | [1747](https://www.acmicpc.net/problem/1747) | 소수&팰린드롬 | 2023.02.28 |
 | [1986](https://www.acmicpc.net/problem/1986) | 체스 | 2023.07.26 |
+| [1991](https://www.acmicpc.net/problem/1991) | 트리 순회 | 2023.02.22 |
 | [1992](https://www.acmicpc.net/problem/1992) | 쿼드트리 | 2024.07.25 |
 | [2002](https://www.acmicpc.net/problem/2002) | 추월 | 2023.08.16 |
 | [2178](https://www.acmicpc.net/problem/2178) | 미로 탐색 | 2022.03.10 |
@@ -23,7 +24,7 @@
 | [2529](https://www.acmicpc.net/problem/2529) | 부등호 | 2024.10.10 |
 | [2531](https://www.acmicpc.net/problem/2531) | 회전 초밥 | 2024.08.07 |
 | [2564](https://www.acmicpc.net/problem/2564) | 경비원 | 2022.02.24 |
-| [2583](https://www.acmicpc.net/problem/2583) | 영역 구하기 | 2023.01.25, 2023.02.22 |
+| [2583](https://www.acmicpc.net/problem/2583) | 영역 구하기 | 2023.01.25 |
 | [2792](https://www.acmicpc.net/problem/2792) | 보석 상자 | 2023.08.02 |
 | [2841](https://www.acmicpc.net/problem/2841) | 외계인의 기타 연주 | 2023.03.22 |
 | [3107](https://www.acmicpc.net/problem/3107) | IPv6 | 2023.08.09 |

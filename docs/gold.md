@@ -1,6 +1,6 @@
 # Gold 문제 목록
 
-총 290문제
+총 305문제
 
 
 ## Gold I
@@ -13,6 +13,7 @@
 | [1300](https://www.acmicpc.net/problem/1300) | K번째 수 | 2024.11.26 |
 | [1561](https://www.acmicpc.net/problem/1561) | 놀이 공원 | 2026.02.11 |
 | [1700](https://www.acmicpc.net/problem/1700) | 멀티탭 스케줄링 | 2025.02.19 |
+| [1933](https://www.acmicpc.net/problem/1933) | 스카이라인 | 2027.01.07 |
 | [2014](https://www.acmicpc.net/problem/2014) | 소수의 곱 | 2026.01.14 |
 | [2307](https://www.acmicpc.net/problem/2307) | 도로검문 | 2025.10.16 |
 | [2933](https://www.acmicpc.net/problem/2933) | 미네랄 | 2025.12.04 |
@@ -24,6 +25,7 @@
 | [16933](https://www.acmicpc.net/problem/16933) | 벽 부수고 이동하기 3 | 2025.01.22 |
 | [17472](https://www.acmicpc.net/problem/17472) | 다리 만들기 2 | 2022.09.14 |
 | [21609](https://www.acmicpc.net/problem/21609) | 상어 중학교 | 2024.01.25 |
+| [24042](https://www.acmicpc.net/problem/24042) | 횡단보도 | 2026.12.10 |
 
 ## Gold II
 
@@ -33,7 +35,7 @@
 | [1039](https://www.acmicpc.net/problem/1039) | 교환 | 2026.01.29 |
 | [1167](https://www.acmicpc.net/problem/1167) | 트리의 지름 | 2022.04.21 |
 | [1368](https://www.acmicpc.net/problem/1368) | 물대기 | 2024.11.05 |
-| [1507](https://www.acmicpc.net/problem/1507) | 궁금한 민호 | 2023.11.09 |
+| [1507](https://www.acmicpc.net/problem/1507) | 궁금한 민호 | 2023.11.09, 2026.04.08 |
 | [1508](https://www.acmicpc.net/problem/1508) | 레이스 | 2025.07.03 |
 | [1525](https://www.acmicpc.net/problem/1525) | 퍼즐 | 2025.04.03 |
 | [1727](https://www.acmicpc.net/problem/1727) | 커플 만들기 | 2025.02.27 |
@@ -45,6 +47,7 @@
 | [2610](https://www.acmicpc.net/problem/2610) | 회의준비 | 2023.07.26 |
 | [2632](https://www.acmicpc.net/problem/2632) | 피자판매 | 2023.09.14 |
 | [2696](https://www.acmicpc.net/problem/2696) | 중앙값 구하기 | 2025.04.24 |
+| [2931](https://www.acmicpc.net/problem/2931) | 가스관 | 2026.04.30 |
 | [3108](https://www.acmicpc.net/problem/3108) | 로고 | 2025.01.15 |
 | [4195](https://www.acmicpc.net/problem/4195) | 친구 네트워크 | 2024.09.25 |
 | [5214](https://www.acmicpc.net/problem/5214) | 환승 | 2025.12.18 |
@@ -59,8 +62,10 @@
 | [14867](https://www.acmicpc.net/problem/14867) | 물통 | 2023.09.21 |
 | [15732](https://www.acmicpc.net/problem/15732) | 도토리 숨기기 | 2026.03.26 |
 | [16920](https://www.acmicpc.net/problem/16920) | 확장 게임 | 2025.09.25 |
+| [16985](https://www.acmicpc.net/problem/16985) | Maaaaaaaaaze | 2026.04.08 |
 | [17136](https://www.acmicpc.net/problem/17136) | 색종이 붙이기 | 2024.08.29 |
 | [17244](https://www.acmicpc.net/problem/17244) | 아맞다우산 | 2024.11.14 |
+| [17611](https://www.acmicpc.net/problem/17611) | 직각다각형 | 2026.11.25 |
 | [17779](https://www.acmicpc.net/problem/17779) | 게리맨더링 2 | 2024.11.14 |
 | [17825](https://www.acmicpc.net/problem/17825) | 주사위 윷놀이 | 2026.01.29 |
 | [17835](https://www.acmicpc.net/problem/17835) | 면접보는 승범이네 | 2025.11.06 |
@@ -123,11 +128,13 @@
 | [15683](https://www.acmicpc.net/problem/15683) | 감시 | 2022.08.10 |
 | [15684](https://www.acmicpc.net/problem/15684) | 사다리 조작 | 2023.03.22 |
 | [15926](https://www.acmicpc.net/problem/15926) | 현욱은 괄호왕이야!! | 2025.11.19 |
+| [16202](https://www.acmicpc.net/problem/16202) | MST 게임 | 2027.01.07 |
 | [16235](https://www.acmicpc.net/problem/16235) | 나무 재테크 | 2022.12.14 |
 | [16236](https://www.acmicpc.net/problem/16236) | 아기 상어 | 2022.04.07 |
 | [16437](https://www.acmicpc.net/problem/16437) | 양 구출 작전 | 2023.11.30 |
 | [16637](https://www.acmicpc.net/problem/16637) | 괄호 추가하기 | 2024.01.04 |
 | [16724](https://www.acmicpc.net/problem/16724) | 피리 부는 사나이 | 2024.06.20 |
+| [16932](https://www.acmicpc.net/problem/16932) | 모양 만들기 | 2026.04.30 |
 | [16934](https://www.acmicpc.net/problem/16934) | 게임 닉네임 | 2023.11.09 |
 | [16947](https://www.acmicpc.net/problem/16947) | 서울 지하철 2호선 | 2023.06.21 |
 | [16954](https://www.acmicpc.net/problem/16954) | 움직이는 미로 탈출 | 2023.07.19 |
@@ -140,11 +147,13 @@
 | [17616](https://www.acmicpc.net/problem/17616) | 등수 찾기 | 2025.11.06 |
 | [17619](https://www.acmicpc.net/problem/17619) | 개구리 점프 | 2025.02.13 |
 | [18808](https://www.acmicpc.net/problem/18808) | 스티커 붙이기 | 2023.10.05 |
+| [19535](https://www.acmicpc.net/problem/19535) | ㄷㄷㄷㅈ | 2026.12.10 |
 | [20058](https://www.acmicpc.net/problem/20058) | 마법사 상어와 파이어스톰 | 2022.06.16 |
 | [20187](https://www.acmicpc.net/problem/20187) | 종이접기 | 2023.10.25, 2023.11.02, 2023.11.09 |
 | [20366](https://www.acmicpc.net/problem/20366) | 같이 눈사람 만들래? | 2023.05.03 |
 | [20440](https://www.acmicpc.net/problem/20440) | 🎵니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마🎵 - 1 | 2025.07.03 |
 | [22860](https://www.acmicpc.net/problem/22860) | 폴더 정리 (small) | 2024.08.13 |
+| [22866](https://www.acmicpc.net/problem/22866) | 탑 보기 | 2026.11.25 |
 | [23288](https://www.acmicpc.net/problem/23288) | 주사위 굴리기 2 | 2024.02.22 |
 | [24513](https://www.acmicpc.net/problem/24513) | 좀비 바이러스 | 2022.05.12 |
 | [25381](https://www.acmicpc.net/problem/25381) | ABBC | 2024.02.01 |
@@ -206,7 +215,10 @@
 | [10216](https://www.acmicpc.net/problem/10216) | Count Circle Groups | 2023.01.04 |
 | [10713](https://www.acmicpc.net/problem/10713) | 기차 여행 | 2025.08.13 |
 | [11000](https://www.acmicpc.net/problem/11000) | 강의실 배정 | 2022.09.28 |
+| [11265](https://www.acmicpc.net/problem/11265) | 끝나지 않는 파티 | 2026.04.30 |
 | [11559](https://www.acmicpc.net/problem/11559) | Puyo Puyo | 2022.12.14 |
+| [13144](https://www.acmicpc.net/problem/13144) | List of Unique Numbers | 2026.04.08 |
+| [13397](https://www.acmicpc.net/problem/13397) | 구간 나누기 2 | 2027.01.07 |
 | [13422](https://www.acmicpc.net/problem/13422) | 도둑 | 2024.02.22 |
 | [13424](https://www.acmicpc.net/problem/13424) | 비밀 모임 | 2022.11.02 |
 | [13975](https://www.acmicpc.net/problem/13975) | 파일 합치기 3 | 2023.02.28 |
@@ -232,6 +244,7 @@
 | [17298](https://www.acmicpc.net/problem/17298) | 오큰수 | 2022.09.21 |
 | [18116](https://www.acmicpc.net/problem/18116) | 로봇 조립 | 2023.03.29 |
 | [18223](https://www.acmicpc.net/problem/18223) | 민준이와 마산 그리고 건우 | 2025.02.13 |
+| [19538](https://www.acmicpc.net/problem/19538) | 루머 | 2026.11.25 |
 | [19942](https://www.acmicpc.net/problem/19942) | 다이어트 | 2024.01.18 |
 | [20007](https://www.acmicpc.net/problem/20007) | 떡 돌리기 | 2025.07.10 |
 | [20056](https://www.acmicpc.net/problem/20056) | 마법사 상어와 파이어볼 | 2023.05.17 |
@@ -239,6 +252,7 @@
 | [21924](https://www.acmicpc.net/problem/21924) | 도시 건설 | 2023.05.03 |
 | [21939](https://www.acmicpc.net/problem/21939) | 문제 추천 시스템 Version 1 | 2023.11.30 |
 | [22856](https://www.acmicpc.net/problem/22856) | 트리 순회 | 2024.02.22 |
+| [22945](https://www.acmicpc.net/problem/22945) | 팀 빌딩 | 2026.12.10 |
 | [24552](https://www.acmicpc.net/problem/24552) | 올바른 괄호 | 2023.10.12 |
 | [25502](https://www.acmicpc.net/problem/25502) | 등차수열? 등비수열? | 2022.09.14 |
 | [30805](https://www.acmicpc.net/problem/30805) | 사전 순 최대 공통 부분 수열 | 2024.09.03 |
@@ -296,6 +310,7 @@
 | [14891](https://www.acmicpc.net/problem/14891) | 톱니바퀴 | 2023.03.15 |
 | [14921](https://www.acmicpc.net/problem/14921) | 용액 합성하기 | 2025.09.10 |
 | [15591](https://www.acmicpc.net/problem/15591) | MooTube (Silver) | 2022.04.28 |
+| [15661](https://www.acmicpc.net/problem/15661) | 링크와 스타트 | 2025.11.19 |
 | [15686](https://www.acmicpc.net/problem/15686) | 치킨 배달 | 2022.04.07 |
 | [15989](https://www.acmicpc.net/problem/15989) | 1, 2, 3 더하기 4 | 2024.08.13 |
 | [16928](https://www.acmicpc.net/problem/16928) | 뱀과 사다리 게임 | 2023.01.25 |
